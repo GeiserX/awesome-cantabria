@@ -8,7 +8,25 @@ Repos que fueron retirados de la lista porque fueron archivados, deprecados o ya
 
 ## Deprecados
 
+- [AEMET Fetch](https://github.com/IFCA-Advanced-Computing/aemet-fetch) - Sin commits en la rama principal desde 2025-04.
+- [Cantabria Beamer Template](https://github.com/steven2358/Cantabria-beamer-template) - Sin commits en la rama principal desde 2024-01.
+- [CKANext FederGob](https://github.com/icane/ckanext-federgob) - Sin commits en la rama principal desde 2021-06.
+- [Curso R](https://github.com/icane/cursoR) - Sin commits en la rama principal desde 2016-10.
+- [Datos Estadísticos](https://github.com/icane/datos-estadisticos) - Sin commits en la rama principal desde 2017-11.
+- [Decidim Cantabria](https://github.com/Platoniq/decidim-cantabria) - Sin commits en la rama principal desde 2023-06.
+- [Demo Datos](https://github.com/icane/demo-datos) - Sin commits en la rama principal desde 2015-03.
+- [Difusión Web](https://github.com/icane/difusion-web) - Sin commits en la rama principal desde 2017-11.
+- [Fichas Municipales](https://github.com/icane/munreport) - Sin commits en la rama principal desde 2016-09.
+- [Hidrología UC](https://github.com/casadoj/Clases) - Sin commits en la rama principal desde 2020-10.
 - [ICANE Metadata](https://github.com/icane/icane-metadata) - Cliente Java para el servicio REST de metadatos del ICANE. Retirado a petición del mantenedor.
+- [ICANE Panorama](https://github.com/masterdatascience-UIMP-UC/icane-panorama) - Sin commits en la rama principal desde 2021-10.
+- [MEDEA III](https://github.com/icane/medea3) - Sin commits en la rama principal desde 2022-07.
+- [pyicane](https://github.com/predicador37/pyicane) - Sin commits en la rama principal desde 2015-03.
+- [SantanderSensors](https://github.com/coodeer/SantanderSensors) - Sin commits en la rama principal desde 2015-01.
+- [SEN2SOC](https://github.com/masdeseiscaracteres/SEN2SOC) - Sin commits en la rama principal desde 2015-09.
+- [SmartMap](https://github.com/Predictia/smartmap) - Sin commits en la rama principal desde 2020-09.
+- [SmartSantander](https://github.com/Predictia/smartsantander) - Sin commits en la rama principal desde 2020-09.
+- [SmartSantander Data Analysis](https://github.com/marcos-garcia/smartsantanderdataanalysis) - Sin commits en la rama principal desde 2014-12.
 - [Vulnerabilidad COVID](https://github.com/icane/vulnerabilidad-covid) - Análisis de vulnerabilidad COVID-19 en Cantabria. Retirado a petición del mantenedor.
 
 ## No cumplen criterios
